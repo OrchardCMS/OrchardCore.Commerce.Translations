@@ -1049,7 +1049,7 @@ msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules
 msgid "Total"
 msgstr ""
 
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/ShoppingCartTable.cshtml:94
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/ShoppingCartTable.cshtml:95
 #. <button type="submit" class="btn btn-primary">@T["Update"]</button>
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.ShoppingCartTable"
 msgid "Update"
