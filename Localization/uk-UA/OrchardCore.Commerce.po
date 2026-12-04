@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
-"PO-Revision-Date: 2026-10-06 16:16\n"
+"PO-Revision-Date: 2026-12-04 17:14\n"
 
 #. public override LocalizedString DisplayText => T["Cart displaying"];
 #: OrchardCore.Commerce/Activities/CartDisplayingEvent.cs:7
@@ -159,7 +159,7 @@ msgid "SKU \"{0}\" does not belong to an existing Product."
 msgstr ""
 
 #. context.AddModelError(nameof(ProductPart.Sku), T["SKU may not contain the dash character."]);
-#: OrchardCore.Commerce/Drivers/ProductPartDisplayDriver.cs:51
+#: OrchardCore.Commerce/Drivers/ProductPartDisplayDriver.cs:60
 msgctxt "OrchardCore.Commerce.Drivers.ProductPartDisplayDriver"
 msgid "SKU may not contain the dash character."
 msgstr ""
@@ -944,10 +944,10 @@ msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules
 msgid "Currency used for specific currency selection mode."
 msgstr ""
 
-#. <label asp-for="VariantsValues[variantKey]">@variantKey @T["Price"] </label>
+#. <label asp-for="VariantsValues[variantKey]">@T["{0} Price", variantKey]</label>
 #: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/PriceVariantsPart.Edit.cshtml:10
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.PriceVariantsPart.Edit"
-msgid "Price"
+msgid "{0} Price"
 msgstr ""
 
 #. <label for="products-filter-title">@T["Title"]</label>
@@ -1064,7 +1064,7 @@ msgid "Total"
 msgstr ""
 
 #. <button type="submit" class="btn btn-primary">@T["Update"]</button>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/ShoppingCartTable.cshtml:94
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/ShoppingCartTable.cshtml:95
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.ShoppingCartTable"
 msgid "Update"
 msgstr ""
@@ -1130,87 +1130,93 @@ msgid "Hint: {0}"
 msgstr ""
 
 #. <label class="custom-control-label" asp-for="Required">@T["Required"]</label>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:6
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:16
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "Required"
 msgstr ""
 
 #. <span class="hint">@T["— Whether a value is required."]</span>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:7
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:17
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "— Whether a value is required."
 msgstr ""
 
 #. <label asp-for="Hint">@T["Hint"]</label>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:13
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:23
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "Hint"
 msgstr ""
 
 #. <span class="hint">@T["The hint text to display for this attribute in the product page."]</span>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:15
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:25
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "The hint text to display for this attribute in the product page."
 msgstr ""
 
 #. <label for="Placeholder">@T["Watermark (placeholder)"]</label>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:21
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:31
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "Watermark (placeholder)"
 msgstr ""
 
 #. <span class="hint">@T["A hint to display when the input is empty. (optional)"]</span>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:23
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:33
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "A hint to display when the input is empty. (optional)"
 msgstr ""
 
 #. <label for="PredefinedValues">@T["Predefined values"]</label>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:29
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:39
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "Predefined values"
 msgstr ""
 
 #. <span class="hint">@T["The set of suggested or allowed values. Enter one value per line."]</span>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:31
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:41
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "The set of suggested or allowed values. Enter one value per line."
 msgstr ""
 
 #. <label class="custom-control-label" asp-for="RestrictToPredefinedValues">@T["Restrict to predefined values"]</label>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:38
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:48
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "Restrict to predefined values"
 msgstr ""
 
 #. <span class="hint">@T["— Whether values should be restricted to the set of predefined values."]</span>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:39
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:49
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "— Whether values should be restricted to the set of predefined values."
 msgstr ""
 
 #. <label class="custom-control-label" asp-for="MultipleValues">@T["Multiple values"]</label>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:46
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:56
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "Multiple values"
 msgstr ""
 
 #. <span class="hint">@T["— Whether multiple values can be selected."]</span>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:47
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:57
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "— Whether multiple values can be selected."
 msgstr ""
 
 #. <label for="DefaultValue">@T["Default value"]</label>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:53
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:63
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "Default value"
 msgstr ""
 
 #. <span class="hint">@T["The default value. (optional)"]</span>
-#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:55
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:65
 msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
 msgid "The default value. (optional)"
+msgstr ""
+
+#. const warning = @T["This action may cause existing products to lose their price or inventory variants. Are you sure you want to continue?"].Value.JsonHtmlContent();
+#: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeFieldSettings.Edit.cshtml:74
+msgctxt ".home.runner.work.OrchardCore.Commerce.OrchardCore.Commerce.src.Modules.OrchardCore.Commerce.Views.TextProductAttributeFieldSettings.Edit"
+msgid "This action may cause existing products to lose their price or inventory variants. Are you sure you want to continue?"
 msgstr ""
 
 #: /home/runner/work/OrchardCore.Commerce/OrchardCore.Commerce/src/Modules/OrchardCore.Commerce/Views/TextProductAttributeValue.cshtml:0
